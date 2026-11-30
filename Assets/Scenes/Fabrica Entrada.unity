@@ -3309,17 +3309,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5322679094207304100, guid: 178bb6b0b7a23c74a84bcbb376734bba, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5414841867181919308, guid: 178bb6b0b7a23c74a84bcbb376734bba, type: 3}
+      propertyPath: m_Mass
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5414841867181919308, guid: 178bb6b0b7a23c74a84bcbb376734bba, type: 3}
       propertyPath: m_Material
       value: 
       objectReference: {fileID: 6200000, guid: a26aa7ab63efff147ad9ed74877b5eb1, type: 2}
     - target: {fileID: 5414841867181919308, guid: 178bb6b0b7a23c74a84bcbb376734bba, type: 3}
       propertyPath: m_GravityScale
-      value: 5
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6710823466928311994, guid: 178bb6b0b7a23c74a84bcbb376734bba, type: 3}
       propertyPath: jumpForce
-      value: 17
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 7541281546074008557, guid: 178bb6b0b7a23c74a84bcbb376734bba, type: 3}
       propertyPath: m_Size.y
