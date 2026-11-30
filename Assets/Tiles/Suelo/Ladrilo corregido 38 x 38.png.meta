@@ -1,19 +1,10 @@
 fileFormatVersion: 2
-guid: 61ea0fb8727e1b242bbb19ebbf2a3c38
+guid: 211e7f005688ada47987a9b33b00ad27
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5105614971504661897
-    second: suelo_piedra_B_0
-  - first:
-      213: -2324995450109798566
-    second: suelo_piedra_B_1
-  - first:
-      213: -5330772217975774634
-    second: suelo_piedra_B_2
-  - first:
-      213: -7578466153510375527
-    second: suelo_piedra_B_3
+      213: -5266227053368258380
+    second: Ladrilo corregido 38 x 38_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -55,12 +46,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 38
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -118,17 +109,43 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: suelo_piedra_B_0
+      name: Ladrilo corregido 38 x 38_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 293
-        width: 5
-        height: 7
+        y: 19
+        width: 37
+        height: 18
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -137,74 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 77a6c8feb363529b0800000000000000
-      internalID: -5105614971504661897
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: suelo_piedra_B_1
-      rect:
-        serializedVersion: 2
-        x: 3
-        y: 0
-        width: 285
-        height: 303
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a575ecbd4f4fbbfd0800000000000000
-      internalID: -2324995450109798566
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: suelo_piedra_B_2
-      rect:
-        serializedVersion: 2
-        x: 285
-        y: 292
-        width: 7
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 652680159ea4506b0800000000000000
-      internalID: -5330772217975774634
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: suelo_piedra_B_3
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 84
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 99f61b19f21e3d690800000000000000
-      internalID: -7578466153510375527
+      spriteID: 4b0de69856a9ae6b0800000000000000
+      internalID: -5266227053368258380
       vertices: []
       indices: 
       edges: []
@@ -213,7 +164,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -223,10 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      suelo_piedra_B_0: -5105614971504661897
-      suelo_piedra_B_1: -2324995450109798566
-      suelo_piedra_B_2: -5330772217975774634
-      suelo_piedra_B_3: -7578466153510375527
+      Ladrilo corregido 38 x 38_0: -5266227053368258380
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

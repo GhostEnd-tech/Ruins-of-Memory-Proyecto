@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Windows;
+using static UnityEngine.RuleTile.TilingRuleOutput;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -44,6 +46,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (!enabled) return;
         rigid.linearVelocity = new Vector2(direction.x, rigid.linearVelocity.y);
     }
 
@@ -78,7 +81,6 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        // Si el script está apagado, la dirección es cero para que no se mueva
         if (!enabled)
         {
             direction = Vector2.zero;
@@ -86,5 +88,17 @@ public class PlayerMovement : MonoBehaviour
         }
 
         direction = inputs.Player.Move.ReadValue<Vector2>() * moveSpeed;
+        Flip();
+    }
+    public void Flip()
+    {
+        if (direction.x > 0.01f)
+        {
+            transform.eulerAngles = new Vector3(0f, 180f, 0f);
+        }
+        else if (direction.x < -0.01f)
+        {
+            transform.eulerAngles = Vector3.zero;
+        }
     }
 }
