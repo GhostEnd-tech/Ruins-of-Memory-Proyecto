@@ -1,11 +1,10 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Windows;
-using static UnityEngine.RuleTile.TilingRuleOutput;
 
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D rigid;
+    [SerializeField] private Transform visual; // Arrastra aquí tu objeto hijo "Visual"
     private InputSystem_Actions inputs;
 
     [SerializeField] private float jumpForce = 8f;
@@ -47,6 +46,7 @@ public class PlayerMovement : MonoBehaviour
     private void FixedUpdate()
     {
         if (!enabled) return;
+
         rigid.linearVelocity = new Vector2(direction.x, rigid.linearVelocity.y);
     }
 
@@ -90,15 +90,19 @@ public class PlayerMovement : MonoBehaviour
         direction = inputs.Player.Move.ReadValue<Vector2>() * moveSpeed;
         Flip();
     }
+
     public void Flip()
     {
+        if (visual == null) return;
+
         if (direction.x > 0.01f)
         {
-            transform.eulerAngles = new Vector3(0f, 180f, 0f);
+            visual.localScale = new Vector3(1f, 1f, 1f);
         }
         else if (direction.x < -0.01f)
         {
-            transform.eulerAngles = Vector3.zero;
+            visual.localScale = new Vector3(-1f, 1f, 1f);
         }
+
     }
 }
