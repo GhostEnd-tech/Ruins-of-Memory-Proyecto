@@ -2,15 +2,12 @@ using UnityEngine;
 
 public class PlayerCotroller : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField]  PlayerMovement playerMovement;
+    [SerializeField] private AnimatorController animatorController;
 
-    // Update is called once per frame
-    void Update()
+
+    public void Update()
     {
-        
+        animatorController.Setint("Velocidad", Mathf.Abs(playerMovement.rigid.linearVelocity.x) > 0.1f ? 1 : 0);
     }
 }

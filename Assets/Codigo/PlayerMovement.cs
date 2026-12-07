@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
-    [SerializeField] private Rigidbody2D rigid;
+    [SerializeField] public Rigidbody2D rigid;
     [SerializeField] private Transform visual; // Arrastra aquí tu objeto hijo "Visual"
     private InputSystem_Actions inputs;
 
